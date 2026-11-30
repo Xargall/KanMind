@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { TaskFormModel } from './task-form-model';
+import { TaskFormModal } from './task-form-modal';
 
-describe('TaskFormModel', () => {
-  let component: TaskFormModel;
-  let fixture: ComponentFixture<TaskFormModel>;
+describe('TaskFormModal', () => {
+  let component: TaskFormModal;
+  let fixture: ComponentFixture<TaskFormModal>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [TaskFormModel],
+      imports: [TaskFormModal],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(TaskFormModel);
+    fixture = TestBed.createComponent(TaskFormModal);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
